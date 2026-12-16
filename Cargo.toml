@@ -1,0 +1,33 @@
+[package]
+name = "crenspire-sitemap"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+repository = "https://github.com/crenspire/laravel-rust-sitemap"
+description = "XML sitemaps for Laravel Rust: build them in code or from your models, split them under a sitemap index, write them to a disk or serve them from a route, and optionally crawl your site."
+keywords = ["laravel", "sitemap", "seo", "xml"]
+categories = ["web-programming"]
+readme = "README.md"
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE"]
+
+[lib]
+name = "crenspire_sitemap"
+
+[features]
+default = []
+## `Models`, which adds every row of a model. Enables `laravel-rust/database`, so your
+## application must enable a database driver feature (it already does if it has models).
+database = ["laravel-rust/database"]
+
+[dependencies]
+laravel-rust = { version = "0.3", default-features = false }
+thiserror = "2"
+url = "2.5"
+
+[dev-dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database-sqlite"] }
+
+[[test]]
+name = "models"
+required-features = ["database"]
