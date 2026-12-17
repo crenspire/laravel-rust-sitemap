@@ -1,6 +1,6 @@
 [package]
 name = "crenspire-sitemap"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
@@ -27,12 +27,12 @@ default = []
 database = ["laravel-rust/database"]
 
 [dependencies]
-laravel-rust = { version = "0.3", default-features = false }
+laravel-rust = { version = "0.4", default-features = false }
 thiserror = "2"
 url = "2.5"
 
 [dev-dependencies]
-laravel-rust = { version = "0.3", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.4", default-features = false, features = ["database-sqlite"] }
 
 [[test]]
 name = "models"

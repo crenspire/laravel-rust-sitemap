@@ -26,7 +26,7 @@
 //! `SITEMAP_CRAWL`, `SITEMAP_CRAWL_DEPTH` (`3`), `SITEMAP_CRAWL_LIMIT` (`500`),
 //! `SITEMAP_CRAWL_ROBOTS` (`true`), and `SITEMAP_CRAWL_USER_AGENT` (`crenspire-sitemap`).
 //!
-//! The package targets Laravel Rust 0.3, which is in beta, and may need changes when the framework
+//! The package targets Laravel Rust 0.4, which is in beta, and may need changes when the framework
 //! releases breaking changes.
 
 #![warn(missing_docs)]
